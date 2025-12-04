@@ -177,4 +177,8 @@ valgrind --leak-check=full --show-leak-kinds=all ./bin/library_management
 
 ## 开发者
 
+<<<<<<< HEAD
 岭南师范学院开发队第一小组
+=======
+岭南师范学院开发队第二小组
+   >>>>>>> 7d23335 (Publish_work_v1.0.0)

@@ -1,0 +1,11 @@
+# ninja log v7
+8	102	7855013806001507	build.ninja	1542fad186419798
+8	102	7854996243934865	C:/Users/´óÄÚ/Desktop/Publish_work/build/cmake_install.cmake	1542fad186419798
+22	97	7855012607703504	CMakeFiles/library_management.dir/src/main.c.obj	52d32dac9b06c966
+19	132	7855000029066053	CMakeFiles/library_management.dir/src/data.c.obj	cc183f3cd5d2bcf5
+24	139	7855000029116084	CMakeFiles/library_management.dir/src/logic.c.obj	9f08bbb77a401577
+27	138	7855000029135985	CMakeFiles/library_management.dir/src/cli.c.obj	56d8ad53168ff936
+22	145	7855000029097092	CMakeFiles/library_management.dir/src/store.c.obj	ba6da6a2990bbf3f
+107	185	7855012608551354	bin/library_management.exe	c75399b5d470e208
+2	497	7855015146452617	CMakeFiles/library_management.dir/src/main.c.obj	52d32dac9b06c966
+508	572	7855015151501376	bin/library_management.exe	c75399b5d470e208
