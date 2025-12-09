@@ -12,8 +12,8 @@
 #include "store.h"
 #include "logic.h"
 #include "cli.h"
-#ifdef _WIN32
 #include <windows.h>
+#ifdef _WIN32
 #endif
 
 /* ========== 常量定义 ========== */
@@ -22,12 +22,15 @@
 
 /**
  * @brief 主函数
+ * 
  */
 int main(void) {
-    #ifdef _WIN32
+    printf("欢迎使用简易图书馆管理系统\n");
+    #ifdef _WIN32                          //设置为仅在WINDOWS下编译，以支持UTF-8编码输出
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 #endif
+
     printf("========================================\n");
     printf("      简易图书馆管理系统\n");
     printf("      正在初始化...\n");
